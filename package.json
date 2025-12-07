@@ -1,0 +1,12 @@
+{
+  "name": "bill-reader-suite",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Monorepo workspace - links to bill-reader apps, kasumi UI library, and shared utilities",
+  "workspaces": [
+    "bill-reader",
+    "bill-reader-utils",
+    "kasumi"
+  ],
+  "license": "MIT"
+}
