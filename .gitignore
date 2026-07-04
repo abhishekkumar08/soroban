@@ -12,6 +12,10 @@ out/
 .turbo/
 .cache/
 *.tsbuildinfo
+storybook-static/
+packages/*/storybook-static/
+packages/*/node_modules/
+packages/*/.turbo/
 
 # Environment files
 .env
@@ -29,6 +33,7 @@ ehthumbs.db
 Thumbs.db
 
 # IDE
+.cursorrules
 .vscode/*
 !.vscode/settings.json
 !.vscode/tasks.json
@@ -52,6 +57,11 @@ pnpm-debug.log*
 coverage/
 .nyc_output/
 *.lcov
+playwright-report/
+test-results/
+
+# Local agent/editor planning files
+.cursor/
 
 # Temporary files
 tmp/
@@ -79,7 +89,7 @@ ui-debug.log
 .eslintcache
 .stylelintcache
 
-
 kasumi/
 bill-reader-utils/
 bill-reader/
+.husky/
