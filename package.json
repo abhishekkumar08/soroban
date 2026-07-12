@@ -33,6 +33,8 @@
     "test:e2e:real": "playwright test -c playwright.real.config.ts tests/e2e/real-stack.spec.ts",
     "test:e2e:shared-auth": "playwright test -c playwright.shared-auth.config.ts tests/e2e/shared-auth.spec.ts",
     "qa:after-dev": "playwright test tests/e2e/visual-upload-regression.spec.ts -c playwright.shared-auth.config.ts --project=chromium",
+    "docs:generate": "node scripts/docs/generate-reference.mjs",
+    "docs:check": "npm run docs:generate && node scripts/docs/check-docs.mjs",
     "clean": "turbo run clean && rm -rf node_modules/.cache .turbo",
     "clean:all": "rm -rf node_modules apps/*/node_modules packages/*/node_modules .turbo",
     "verify": "npm run lint && npm run build",

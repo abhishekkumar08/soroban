@@ -19,9 +19,12 @@ packages/*/.turbo/
 
 # Environment files
 .env
+.env.production
 .env.local
+.env.aws-local
 .env.*.local
 .envrc
+infra/docker/local-ca/*.crt
 
 # OS files
 .DS_Store
@@ -52,6 +55,7 @@ yarn-debug.log*
 yarn-error.log*
 lerna-debug.log*
 pnpm-debug.log*
+backups/
 
 # Testing
 coverage/
@@ -59,9 +63,12 @@ coverage/
 *.lcov
 playwright-report/
 test-results/
+artifacts/
+.lighthouse/
 
 # Local agent/editor planning files
 .cursor/
+.gstack/
 
 # Temporary files
 tmp/
@@ -81,6 +88,10 @@ ui-debug.log
 
 # Vercel
 .vercel
+
+# Generated deployment SEO files
+infra/seo/robots.txt
+infra/seo/sitemap.xml
 
 # Misc
 *.seed
