@@ -24,6 +24,7 @@ GitHub Wiki can be published from the same source docs into the separate `bill-r
 | Configure safely            | [Environment Variables](./docs/wiki/reference/environment-variables.md), [Secrets](./docs/devops/SECRETS.md), [Threat Model](./docs/wiki/security/threat-model.md)                        |
 | Check documentation quality | [Documentation Scorecard](./docs/wiki/DOCUMENTATION_SCORECARD.md), [Contributing to Docs](./docs/wiki/CONTRIBUTING.md)                                                                    |
 | Review repository hygiene   | [Repository Hygiene and Secret Audit](./docs/repository-hygiene-audit.md)                                                                                                                 |
+| Review cleanup verification | [Whole-Repository Cleanup Report](./docs/audits/final-cleanup-report.md), [UI Route Coverage](./docs/audits/ui-route-coverage.md)                                                           |
 
 <details>
 <summary><strong>Complete engineering documentation catalogue</strong></summary>
@@ -163,10 +164,10 @@ GitHub Wiki can be published from the same source docs into the separate `bill-r
 
 ## Packages
 
-| Package       | Description                                                   |
-| ------------- | ------------------------------------------------------------- |
-| **@mw/ui**    | Design system with glassmorphism components (formerly Kasumi) |
-| **@mw/utils** | Shared utilities, formatters, and hooks                       |
+| Package      | Description                                      |
+| ------------ | ------------------------------------------------ |
+| **@mw/auth** | Shared authentication context and API client     |
+| **@mw/ui**   | Shared application shell and maintained UI layer |
 
 ## Project Structure
 
@@ -180,8 +181,9 @@ moneywise/
 │   ├── price-hunter/      # Price comparison (Vite)
 │   └── tax-filing/        # Tax preparation and Form 16 parsing
 ├── packages/
-│   ├── ui/                # @mw/ui - Design system
-│   └── utils/             # @mw/utils - Shared utilities
+│   ├── auth/              # @mw/auth - Authentication and API client
+│   ├── ui/                # @mw/ui - Application shell and UI
+│   └── utils/             # Legacy E2E fixture data; not app runtime
 ├── infra/                 # Local AWS, Kubernetes, observability config
 ├── scripts/               # Dev, security, backup, local AWS scripts
 ├── docs/                  # Architecture and operating docs
