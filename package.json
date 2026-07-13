@@ -43,6 +43,7 @@
     "build:packages": "turbo run build --filter='./packages/*'",
     "audit:dead-code": "knip",
     "lint": "turbo run lint",
+    "lint:all": "turbo run lint",
     "lint:fix": "turbo run lint:fix",
     "format": "prettier --write \"**/*.{js,jsx,ts,tsx,json,css,md}\"",
     "format:check": "prettier --check \"**/*.{js,jsx,ts,tsx,json,css,md}\"",
