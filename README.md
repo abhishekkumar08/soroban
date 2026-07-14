@@ -12,19 +12,20 @@ GitHub Wiki can be published from the same source docs into the separate `bill-r
 
 ## Documentation Hub
 
-| Goal                        | Start here                                                                                                                                                                                |
-| --------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Understand the whole system | [Engineering Wiki](./docs/wiki/README.md), [Architecture](./docs/ARCHITECTURE.md), [MoneyWise HLD](./docs/writeups/moneywise-hld.md)                                                      |
-| Run and operate it          | [Operating Manual](./OPERATING_MANUAL.md), [How to Run](./docs/HOW_TO_RUN.md), [Runbooks](./docs/wiki/runbooks/README.md)                                                                 |
-| Explore apps and APIs       | [Apps Index](./docs/wiki/apps/README.md), [API Catalog](./docs/wiki/reference/api-route-catalog.md), [Generated Routes](./docs/wiki/generated/api-routes.md)                              |
-| Understand data             | [Database Schema](./docs/wiki/architecture/database-schema.md), [Data Dictionary](./docs/wiki/reference/data-dictionary.md), [Generated Models](./docs/wiki/generated/database-models.md) |
-| Learn system design         | [Architecture Decisions](./docs/wiki/decisions/README.md), [LLD Index](./docs/wiki/low-level-design/README.md), [Hands-on Labs](./docs/wiki/labs/README.md)                               |
-| Debug and observe           | [Backend Observatory](./docs/writeups/local-observability-stack.md), [Observability Runbook](./docs/wiki/runbooks/observability.md)                                                       |
-| Review performance          | [Load and Capacity Report](./docs/performance/2026-07-12-load-test-report.md), [Runtime Performance](./docs/wiki/optimization/runtime-performance.md)                                     |
-| Configure safely            | [Environment Variables](./docs/wiki/reference/environment-variables.md), [Secrets](./docs/devops/SECRETS.md), [Threat Model](./docs/wiki/security/threat-model.md)                        |
-| Check documentation quality | [Documentation Scorecard](./docs/wiki/DOCUMENTATION_SCORECARD.md), [Contributing to Docs](./docs/wiki/CONTRIBUTING.md)                                                                    |
-| Review repository hygiene   | [Repository Hygiene and Secret Audit](./docs/repository-hygiene-audit.md)                                                                                                                 |
-| Review cleanup verification | [Whole-Repository Cleanup Report](./docs/audits/final-cleanup-report.md), [UI Route Coverage](./docs/audits/ui-route-coverage.md)                                                           |
+| Goal                                | Start here                                                                                                                                                                                                    |
+| ----------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Understand the whole system         | [Engineering Wiki](./docs/wiki/README.md), [Architecture](./docs/ARCHITECTURE.md), [MoneyWise HLD](./docs/writeups/moneywise-hld.md)                                                                          |
+| Run and operate it                  | [Operating Manual](./OPERATING_MANUAL.md), [How to Run](./docs/HOW_TO_RUN.md), [Runbooks](./docs/wiki/runbooks/README.md)                                                                                     |
+| Explore apps and APIs               | [Apps Index](./docs/wiki/apps/README.md), [OpenAPI 3.1](./docs/wiki/reference/openapi.md), [API Catalog](./docs/wiki/reference/api-route-catalog.md), [Generated Routes](./docs/wiki/generated/api-routes.md) |
+| Understand data                     | [Database Schema](./docs/wiki/architecture/database-schema.md), [Data Dictionary](./docs/wiki/reference/data-dictionary.md), [Generated Models](./docs/wiki/generated/database-models.md)                     |
+| Learn system design                 | [Architecture Decisions](./docs/wiki/decisions/README.md), [LLD Index](./docs/wiki/low-level-design/README.md), [Hands-on Labs](./docs/wiki/labs/README.md)                                                   |
+| Debug and observe                   | [Backend Observatory](./docs/writeups/local-observability-stack.md), [Observability Runbook](./docs/wiki/runbooks/observability.md)                                                                           |
+| Review performance                  | [Load and Capacity Report](./docs/performance/2026-07-12-load-test-report.md), [Runtime Performance](./docs/wiki/optimization/runtime-performance.md)                                                         |
+| Configure safely                    | [Environment Variables](./docs/wiki/reference/environment-variables.md), [Secrets](./docs/devops/SECRETS.md), [Threat Model](./docs/wiki/security/threat-model.md)                                            |
+| Check documentation quality         | [Documentation Scorecard](./docs/wiki/DOCUMENTATION_SCORECARD.md), [UI Evidence](./docs/wiki/architecture/ui-evidence.md), [Contributing to Docs](./docs/wiki/CONTRIBUTING.md)                                |
+| Separate local and production proof | [Production Readiness](./docs/wiki/reference/production-readiness.md)                                                                                                                                         |
+| Review repository hygiene           | [Repository Hygiene and Secret Audit](./docs/repository-hygiene-audit.md)                                                                                                                                     |
+| Review cleanup verification         | [Whole-Repository Cleanup Report](./docs/audits/final-cleanup-report.md), [UI Route Coverage](./docs/audits/ui-route-coverage.md)                                                                             |
 
 <details>
 <summary><strong>Complete engineering documentation catalogue</strong></summary>
@@ -332,3 +333,175 @@ npm run build
 ## License
 
 MIT
+
+<!-- BEGIN GENERATED DOCUMENTATION INDEX -->
+
+## Complete Documentation Index
+
+This generated index links every maintained documentation artifact. Run `npm run docs:generate` after adding, moving, or deleting a document.
+
+### Audits and verification
+
+- [API and Prisma Audit](./docs/audits/api.md)
+- [Repository cleanup baseline](./docs/audits/baseline.md)
+- [Expense Tracker Cleanup Audit](./docs/audits/expense-tracker.md)
+- [Whole-Repository Cleanup And UI Verification Report](./docs/audits/final-cleanup-report.md)
+- [Fuel Tracker Cleanup Audit](./docs/audits/fuel-tracker.md)
+- [Host Cleanup and UI Verification Audit](./docs/audits/host.md)
+- [Infrastructure, Scripts, Tests, and Documentation Audit](./docs/audits/infrastructure-scripts-tests-docs.md)
+- [Price Hunter Cleanup Receipt](./docs/audits/price-hunter.md)
+- [Shared Packages Audit](./docs/audits/shared-packages.md)
+- [Split Pay cleanup receipt](./docs/audits/split-pay.md)
+- [Tax Filing Cleanup Receipt](./docs/audits/tax-filing.md)
+- [UI Route And Theme Coverage](./docs/audits/ui-route-coverage.md)
+
+### Company OS and agents
+
+- [Agent Handoff Template](./docs/agents/AGENT_HANDOFF_TEMPLATE.md)
+- [MoneyWise Agent Registry](./docs/agents/AGENT_REGISTRY.md)
+- [Agent Workflow](./docs/agents/agent-workflow.md)
+- [CEO Board](./docs/agents/CEO_BOARD.md)
+- [MW-CEO-001: Public Beta Operating Model Approval](./docs/agents/tasks/MW-CEO-001.md)
+- [MW-ENG-021: API Catalog And DB Schema In Observability](./docs/agents/tasks/MW-ENG-021.md)
+- [MW-INFRA-017: Prometheus And Grafana Defaults](./docs/agents/tasks/MW-INFRA-017.md)
+- [MW-PM-014: Public Beta Onboarding And Support Acceptance Criteria](./docs/agents/tasks/MW-PM-014.md)
+- [MW-QA-011: Full App QA Gate](./docs/agents/tasks/MW-QA-011.md)
+- [MW-QA-012: Login Contrast Verification](./docs/agents/tasks/MW-QA-012.md)
+- [MW-SUP-004: Beta Issue Intake And Triage](./docs/agents/tasks/MW-SUP-004.md)
+- [MW-TPM-008: Auth, Support, QA, Observability Rollout](./docs/agents/tasks/MW-TPM-008.md)
+- [QA Ticket: Login Page Contrast](./docs/agents/tickets/QA-2026-07-10-login-contrast.md)
+- [MoneyWise Agent Worklog](./docs/agents/WORKLOG.md)
+
+### Core documentation
+
+- [MoneyWise Architecture](./docs/ARCHITECTURE.md)
+- [MoneyWise Build Optimization](./docs/build-optimization.md)
+- [✨ Code Quality & Standards](./docs/CODE_QUALITY.md)
+- [MoneyWise Features](./docs/FEATURES.md)
+- [How to Run MoneyWise (Bill Reader Suite)](./docs/HOW_TO_RUN.md)
+- [MoneyWise AWS-Local Simulation](./docs/local-aws-simulation.md)
+- [MoneyWise Local Kubernetes Runtime](./docs/local-kubernetes.md)
+- [MoneyWise Repository Hygiene and Secret Audit](./docs/repository-hygiene-audit.md)
+- [MoneyWise Setup](./docs/SETUP.md)
+- [MoneyWise Tech Stack and Decisions](./docs/TECH_STACK_DECISIONS.md)
+
+### DevOps and operations
+
+- [MoneyWise DevOps Concept Map](./docs/devops/DEVOPS_CONCEPTS.md)
+- [MoneyWise Disaster Recovery](./docs/devops/DISASTER_RECOVERY.md)
+- [MoneyWise Secrets Management](./docs/devops/SECRETS.md)
+
+### Engineering wiki
+
+- [Expense Tracker App](./docs/wiki/apps/expense-tracker.md)
+- [Fuel Tracker App](./docs/wiki/apps/fuel-tracker.md)
+- [Host, Admin, CEO Portal, and Observatory](./docs/wiki/apps/host-admin.md)
+- [Personal Finance Intelligence](./docs/wiki/apps/personal-finance-intelligence.md)
+- [Price Hunter / Deals App](./docs/wiki/apps/price-hunter.md)
+- [App-Wise Wiki](./docs/wiki/apps/README.md)
+- [Split Pay App](./docs/wiki/apps/split-pay.md)
+- [Tax Filing App](./docs/wiki/apps/tax-filing.md)
+- [Architecture: API Contracts](./docs/wiki/architecture/api-contracts.md)
+- [Architecture: Data Flow](./docs/wiki/architecture/data-flow.md)
+- [Architecture: Database Schema](./docs/wiki/architecture/database-schema.md)
+- [HLD: MoneyWise System Architecture](./docs/wiki/architecture/hld.md)
+- [Local Intelligence Architecture](./docs/wiki/architecture/local-intelligence.md)
+- [UI Evidence And Freshness](./docs/wiki/architecture/ui-evidence.md)
+- [Visual System Walkthrough](./docs/wiki/architecture/visual-walkthrough.md)
+- [Contributing to the MoneyWise Engineering Wiki](./docs/wiki/CONTRIBUTING.md)
+- [ADR-001: Modular API with Independent Frontend Applications](./docs/wiki/decisions/ADR-001-modular-monolith.md)
+- [ADR-002: Deterministic and Local Intelligence Before Cloud AI](./docs/wiki/decisions/ADR-002-local-deterministic-intelligence.md)
+- [ADR-003: Distinct PostgreSQL, Redis, and Kafka Responsibilities](./docs/wiki/decisions/ADR-003-data-service-responsibilities.md)
+- [ADR-004: Local Production Simulation with Docker Compose and Kind](./docs/wiki/decisions/ADR-004-local-production-simulation.md)
+- [MoneyWise Architecture Decision Records](./docs/wiki/decisions/README.md)
+- [AWS Target Architecture](./docs/wiki/devops/aws-target-architecture.md)
+- [DevOps: Kubernetes Runtime](./docs/wiki/devops/kubernetes.md)
+- [DevOps: Local AWS Simulation](./docs/wiki/devops/local-aws.md)
+- [DevOps: Observability](./docs/wiki/devops/observability.md)
+- [DevOps Wiki](./docs/wiki/devops/README.md)
+- [DevOps: Secrets and Security](./docs/wiki/devops/security-secrets.md)
+- [MoneyWise Documentation Quality Scorecard](./docs/wiki/DOCUMENTATION_SCORECARD.md)
+- [Generated API Route Inventory](./docs/wiki/generated/api-routes.md)
+- [Generated Prisma Model Inventory](./docs/wiki/generated/database-models.md)
+- [Generated OpenAPI 3.1 Specification](./docs/wiki/generated/openapi.json)
+- [MoneyWise Interview Guide](./docs/wiki/interview-guide.md)
+- [Lab: Debug a Statement Ingestion Failure](./docs/wiki/labs/debug-statement-ingestion.md)
+- [Lab: Follow a Domain Event Through Kafka](./docs/wiki/labs/follow-a-domain-event.md)
+- [Lab: Find the MoneyWise API Saturation Knee](./docs/wiki/labs/investigate-api-latency.md)
+- [MoneyWise Hands-On Engineering Labs](./docs/wiki/labs/README.md)
+- [Lab: Trace One Fuel Transaction Across MoneyWise](./docs/wiki/labs/trace-a-transaction.md)
+- [LLD: Company OS Task Board](./docs/wiki/low-level-design/company-os-task-board.md)
+- [Low-Level Design Index](./docs/wiki/low-level-design/README.md)
+- [LLD: Rule Engine](./docs/wiki/low-level-design/rule-engine.md)
+- [LLD: Global Support Chatbot](./docs/wiki/low-level-design/support-chatbot.md)
+- [LLD: Transaction Ingestion](./docs/wiki/low-level-design/transaction-ingestion.md)
+- [Optimization: Build System](./docs/wiki/optimization/build-optimization.md)
+- [Optimization Wiki](./docs/wiki/optimization/README.md)
+- [Optimization: Runtime and Frontend Performance](./docs/wiki/optimization/runtime-performance.md)
+- [MoneyWise Engineering Wiki](./docs/wiki/README.md)
+- [API Route Catalog](./docs/wiki/reference/api-route-catalog.md)
+- [Data Dictionary](./docs/wiki/reference/data-dictionary.md)
+- [MoneyWise Environment Variables Reference](./docs/wiki/reference/environment-variables.md)
+- [OpenAPI 3.1 Contract](./docs/wiki/reference/openapi.md)
+- [Production Readiness And Evidence Boundaries](./docs/wiki/reference/production-readiness.md)
+- [Reference Index](./docs/wiki/reference/README.md)
+- [Authentication and Shared Session Runbook](./docs/wiki/runbooks/authentication.md)
+- [Cross-App Transaction Synchronization Runbook](./docs/wiki/runbooks/cross-app-sync.md)
+- [Deals Search Latency and Failure Runbook](./docs/wiki/runbooks/deals-search.md)
+- [Local Infrastructure Recovery Runbook](./docs/wiki/runbooks/local-infrastructure.md)
+- [Observability Data Missing or Incorrect Runbook](./docs/wiki/runbooks/observability.md)
+- [MoneyWise Operational Runbooks](./docs/wiki/runbooks/README.md)
+- [Statement and Protected-PDF Ingestion Runbook](./docs/wiki/runbooks/statement-ingestion.md)
+- [Security Index](./docs/wiki/security/README.md)
+- [Security Threat Model](./docs/wiki/security/threat-model.md)
+- [Testing: E2E and QA Strategy](./docs/wiki/testing/e2e-strategy.md)
+
+### Generated evidence
+
+- [UI Evidence Manifest](./docs/evidence/ui/manifest.json)
+- [UI Evidence Scenarios](./docs/evidence/ui/scenarios.json)
+
+### Implementation plans
+
+- [Phase 2 Local Intelligence Implementation Plan](./docs/superpowers/plans/2026-07-01-phase-2-local-intelligence.md)
+- [Real Local Stack Implementation Plan](./docs/superpowers/plans/2026-07-01-real-local-stack.md)
+- [Platform Complexity Implementation Plan](./docs/superpowers/plans/2026-07-02-platform-complexity.md)
+- [Backend Observatory Implementation Plan](./docs/superpowers/plans/2026-07-10-backend-observatory.md)
+- [Company OS And Observability Implementation Plan](./docs/superpowers/plans/2026-07-10-company-os-observability.md)
+- [MoneyWise DevOps Platform Layer Plan](./docs/superpowers/plans/2026-07-10-devops-platform-layer.md)
+- [Global Support Chat And Real Intelligence Implementation Plan](./docs/superpowers/plans/2026-07-11-global-support-chat-and-real-intelligence.md)
+- [Trello-Style Company OS Task Board Implementation Plan](./docs/superpowers/plans/2026-07-11-trello-style-company-os-task-board.md)
+- [MoneyWise Documentation Gold Mine Implementation Plan](./docs/superpowers/plans/2026-07-12-documentation-gold-mine.md)
+- [MoneyWise Load Testing Implementation Plan](./docs/superpowers/plans/2026-07-12-moneywise-load-testing.md)
+- [Documentation 10/10 Implementation Plan](./docs/superpowers/plans/2026-07-14-documentation-10-of-10.md)
+- [MoneyWise Documentation Gold Mine Design](./docs/superpowers/specs/2026-07-12-documentation-gold-mine-design.md)
+
+### Performance
+
+- [2026 07 12 Load Test Report](./docs/performance/2026-07-12-load-test-report.html)
+- [MoneyWise Load and Capacity Test](./docs/performance/2026-07-12-load-test-report.md)
+
+### Repository guides
+
+- [MoneyWise Agent Charters](./AGENT_CHARTERS.md)
+- [MoneyWise Company OS](./COMPANY_OS.md)
+- [MoneyWise Production Deployment](./DEPLOYMENT.md)
+- [MoneyWise Operating Manual](./OPERATING_MANUAL.md)
+- [MoneyWise SEO and Public Beta Checklist](./SEO_CHECKLIST.md)
+
+### Resume
+
+- [Abhishek Kumar Resume](./docs/resume/abhishek-kumar-resume.tex)
+
+### Roadmap
+
+- [Public Beta Company Plan](./docs/roadmap/public-beta-company-plan.md)
+
+### Technical writeups
+
+- [Local Observability Stack: Seeing the Backend Without Cloud Spend](./docs/writeups/local-observability-stack.md)
+- [MoneyWise HLD: Local-First Personal Finance Platform](./docs/writeups/moneywise-hld.md)
+- [MoneyWise Technical Writeups](./docs/writeups/README.md)
+- [Statement Parser LLD: From Bank File to Auditable Transactions](./docs/writeups/statement-parser-lld.md)
+
+<!-- END GENERATED DOCUMENTATION INDEX -->
