@@ -473,8 +473,10 @@ This generated index links every maintained documentation artifact. Run `npm run
 - [Trello-Style Company OS Task Board Implementation Plan](./docs/superpowers/plans/2026-07-11-trello-style-company-os-task-board.md)
 - [MoneyWise Documentation Gold Mine Implementation Plan](./docs/superpowers/plans/2026-07-12-documentation-gold-mine.md)
 - [MoneyWise Load Testing Implementation Plan](./docs/superpowers/plans/2026-07-12-moneywise-load-testing.md)
+- [Backend Learning Lab Implementation Plan](./docs/superpowers/plans/2026-07-14-backend-learning-lab.md)
 - [Documentation 10/10 Implementation Plan](./docs/superpowers/plans/2026-07-14-documentation-10-of-10.md)
 - [MoneyWise Documentation Gold Mine Design](./docs/superpowers/specs/2026-07-12-documentation-gold-mine-design.md)
+- [MoneyWise Backend Learning Lab Design](./docs/superpowers/specs/2026-07-14-backend-learning-lab-design.md)
 
 ### Performance
 
