@@ -343,6 +343,7 @@ This generated index links every maintained documentation artifact. Run `npm run
 
 ### Audits and verification
 
+- [Backend Learning Lab Verification](./docs/audits/2026-07-14-backend-learning-lab-verification.md)
 - [API and Prisma Audit](./docs/audits/api.md)
 - [Repository cleanup baseline](./docs/audits/baseline.md)
 - [Expense Tracker Cleanup Audit](./docs/audits/expense-tracker.md)
