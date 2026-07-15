@@ -12,20 +12,20 @@ GitHub Wiki can be published from the same source docs into the separate `bill-r
 
 ## Documentation Hub
 
-| Goal                                | Start here                                                                                                                                                                                                    |
-| ----------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Understand the whole system         | [Engineering Wiki](./docs/wiki/README.md), [Architecture](./docs/ARCHITECTURE.md), [MoneyWise HLD](./docs/writeups/moneywise-hld.md)                                                                          |
-| Run and operate it                  | [Operating Manual](./OPERATING_MANUAL.md), [How to Run](./docs/HOW_TO_RUN.md), [Runbooks](./docs/wiki/runbooks/README.md)                                                                                     |
-| Explore apps and APIs               | [Apps Index](./docs/wiki/apps/README.md), [OpenAPI 3.1](./docs/wiki/reference/openapi.md), [API Catalog](./docs/wiki/reference/api-route-catalog.md), [Generated Routes](./docs/wiki/generated/api-routes.md) |
-| Understand data                     | [Database Schema](./docs/wiki/architecture/database-schema.md), [Data Dictionary](./docs/wiki/reference/data-dictionary.md), [Generated Models](./docs/wiki/generated/database-models.md)                     |
-| Learn system design                 | [Architecture Decisions](./docs/wiki/decisions/README.md), [LLD Index](./docs/wiki/low-level-design/README.md), [Hands-on Labs](./docs/wiki/labs/README.md)                                                   |
-| Debug and observe                   | [Backend Observatory](./docs/writeups/local-observability-stack.md), [Observability Runbook](./docs/wiki/runbooks/observability.md)                                                                           |
-| Review performance                  | [Load and Capacity Report](./docs/performance/2026-07-12-load-test-report.md), [Runtime Performance](./docs/wiki/optimization/runtime-performance.md)                                                         |
-| Configure safely                    | [Environment Variables](./docs/wiki/reference/environment-variables.md), [Secrets](./docs/devops/SECRETS.md), [Threat Model](./docs/wiki/security/threat-model.md)                                            |
-| Check documentation quality         | [Documentation Scorecard](./docs/wiki/DOCUMENTATION_SCORECARD.md), [UI Evidence](./docs/wiki/architecture/ui-evidence.md), [Contributing to Docs](./docs/wiki/CONTRIBUTING.md)                                |
-| Separate local and production proof | [Production Readiness](./docs/wiki/reference/production-readiness.md)                                                                                                                                         |
-| Review repository hygiene           | [Repository Hygiene and Secret Audit](./docs/repository-hygiene-audit.md)                                                                                                                                     |
-| Review cleanup verification         | [Whole-Repository Cleanup Report](./docs/audits/final-cleanup-report.md), [UI Route Coverage](./docs/audits/ui-route-coverage.md)                                                                             |
+| Goal                                | Start here                                                                                                                                                                                                                    |
+| ----------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Understand the whole system         | [Engineering Wiki](./docs/wiki/README.md), [Architecture](./docs/ARCHITECTURE.md), [MoneyWise HLD](./docs/writeups/moneywise-hld.md)                                                                                          |
+| Run and operate it                  | [Operating Manual](./OPERATING_MANUAL.md), [How to Run](./docs/HOW_TO_RUN.md), [Runbooks](./docs/wiki/runbooks/README.md)                                                                                                     |
+| Explore apps and APIs               | [Apps Index](./docs/wiki/apps/README.md), [OpenAPI 3.1](./docs/wiki/reference/openapi.md), [API Catalog](./docs/wiki/reference/api-route-catalog.md), [Generated Routes](./docs/wiki/generated/api-routes.md)                 |
+| Understand data                     | [Database Schema](./docs/wiki/architecture/database-schema.md), [Data Dictionary](./docs/wiki/reference/data-dictionary.md), [Generated Models](./docs/wiki/generated/database-models.md)                                     |
+| Learn system design                 | [Architecture Decisions](./docs/wiki/decisions/README.md), [LLD Index](./docs/wiki/low-level-design/README.md), [Hands-on Labs](./docs/wiki/labs/README.md), [Backend Learning Lab](./docs/wiki/labs/backend-learning-lab.md) |
+| Debug and observe                   | [Backend Observatory](./docs/writeups/local-observability-stack.md), [Observability Runbook](./docs/wiki/runbooks/observability.md)                                                                                           |
+| Review performance                  | [Load and Capacity Report](./docs/performance/2026-07-12-load-test-report.md), [Runtime Performance](./docs/wiki/optimization/runtime-performance.md)                                                                         |
+| Configure safely                    | [Environment Variables](./docs/wiki/reference/environment-variables.md), [Secrets](./docs/devops/SECRETS.md), [Threat Model](./docs/wiki/security/threat-model.md)                                                            |
+| Check documentation quality         | [Documentation Scorecard](./docs/wiki/DOCUMENTATION_SCORECARD.md), [UI Evidence](./docs/wiki/architecture/ui-evidence.md), [Contributing to Docs](./docs/wiki/CONTRIBUTING.md)                                                |
+| Separate local and production proof | [Production Readiness](./docs/wiki/reference/production-readiness.md)                                                                                                                                                         |
+| Review repository hygiene           | [Repository Hygiene and Secret Audit](./docs/repository-hygiene-audit.md)                                                                                                                                                     |
+| Review cleanup verification         | [Whole-Repository Cleanup Report](./docs/audits/final-cleanup-report.md), [UI Route Coverage](./docs/audits/ui-route-coverage.md)                                                                                             |
 
 <details>
 <summary><strong>Complete engineering documentation catalogue</strong></summary>
@@ -131,6 +131,7 @@ GitHub Wiki can be published from the same source docs into the separate `bill-r
 ### Hands-on Learning
 
 - [Labs Index](./docs/wiki/labs/README.md)
+- [Backend Learning Lab](./docs/wiki/labs/backend-learning-lab.md)
 - [Trace a Transaction](./docs/wiki/labs/trace-a-transaction.md)
 - [Debug Statement Ingestion](./docs/wiki/labs/debug-statement-ingestion.md)
 - [Investigate API Latency](./docs/wiki/labs/investigate-api-latency.md)
@@ -425,6 +426,7 @@ This generated index links every maintained documentation artifact. Run `npm run
 - [Generated Prisma Model Inventory](./docs/wiki/generated/database-models.md)
 - [Generated OpenAPI 3.1 Specification](./docs/wiki/generated/openapi.json)
 - [MoneyWise Interview Guide](./docs/wiki/interview-guide.md)
+- [Lab: Backend Learning Path](./docs/wiki/labs/backend-learning-lab.md)
 - [Lab: Debug a Statement Ingestion Failure](./docs/wiki/labs/debug-statement-ingestion.md)
 - [Lab: Follow a Domain Event Through Kafka](./docs/wiki/labs/follow-a-domain-event.md)
 - [Lab: Find the MoneyWise API Saturation Knee](./docs/wiki/labs/investigate-api-latency.md)
