@@ -60,6 +60,7 @@ backups/
 # Testing
 coverage/
 .nyc_output/
+/output/
 *.lcov
 playwright-report/
 test-results/
