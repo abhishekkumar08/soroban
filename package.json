@@ -10,6 +10,7 @@
   ],
   "scripts": {
     "dev": "turbo run dev",
+    "dev:local": "bash scripts/dev-local.sh",
     "dev:all": "bash scripts/dev-all.sh",
     "dev:host": "turbo run dev --filter=@mw/host",
     "dev:fuel": "turbo run dev --filter=@mw/fuel-tracker",
