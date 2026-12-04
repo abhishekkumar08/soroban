@@ -3,3 +3,6 @@ dist/
 .turbo/
 coverage/
 .cursorrules
+.DS_Store
+.claude/
+tmp/
